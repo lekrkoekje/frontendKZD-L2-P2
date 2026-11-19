@@ -1,0 +1,9 @@
+Vue + Vite: elke sectie is een eigen component, zo blijft de code overzichtelijk.
+
+Bootstrap: het grid (container, row, col) zorgt voor de 3 stappen. PC 3 kolommen, tablet 2 kolommen, mobiel 1 kolom. Verder de navbar (hamburger-menu op kleinere schermen), carousel en cards.
+
+Eigen CSS: alleen de achtergrondkleur, de hoogte van de hero en dezelfde verhouding voor de foto's.
+
+fetch(): categories.json wordt opgehaald met fetch() en met v-for wordt er voor elke categorie een blok gemaakt.
+
+SEO: semantische HTML (header, nav, main, section, footer), de navigatie in een lijst (ul/li), een goede koppenstructuur (h1, h2, h3), alt-teksten bij foto's en een meta description.
